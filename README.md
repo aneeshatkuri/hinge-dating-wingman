@@ -1,8 +1,8 @@
-# Dating Wingman
+# Hinge Dating Wingman
 
-A Claude skill that helps you figure out what to say on dating apps, in a way that still sounds like you.
+A Claude skill that helps you figure out what to say on Hinge, in a way that still sounds like you.
 
-It works from text or screenshots, so it isn't tied to one app. It only writes drafts. You decide what gets sent.
+It works from text or screenshots, so you can use it for other dating apps too. It only writes drafts. You decide what gets sent.
 
 ## What it does
 
@@ -40,15 +40,15 @@ Each draft is checked on four things: it's specific, easy to answer, true, and s
 ## Install
 
 ```sh
-git clone https://github.com/aneeshatkuri/dating-wingman.git ~/.claude/skills/dating-wingman
+git clone https://github.com/aneeshatkuri/hinge-dating-wingman.git ~/.claude/skills/hinge-dating-wingman
 ```
 
-Start a new Claude Code session and type `/dating-wingman`, or just describe what you need.
+Start a new Claude Code session and type `/hinge-dating-wingman`, or just describe what you need.
 
 ## Teach it your voice
 
 ```sh
-cd ~/.claude/skills/dating-wingman
+cd ~/.claude/skills/hinge-dating-wingman
 cp voice-card.template.md voice-card.md
 ```
 
@@ -59,3 +59,4 @@ Fill in what you like. Git ignores `voice-card.md`, so it won't be committed by 
 - Crop out names, photos and contact details before you share a screenshot.
 - It won't make up facts about you, pressure anyone, or keep messaging someone who isn't interested.
 - It never touches your dating accounts.
+- This is a personal project. It is not affiliated with Hinge.
